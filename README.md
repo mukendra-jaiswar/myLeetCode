@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0202-happy-number) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0070-climbing-stairs](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0120-triangle) |
 | [0338-counting-bits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0338-counting-bits) |
@@ -321,4 +323,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
