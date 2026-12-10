@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0400-nth-digit) |
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
+| [0441-arranging-coins](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0374-guess-number-higher-or-lower) |
 | [0400-nth-digit](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0400-nth-digit) |
+| [0441-arranging-coins](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0441-arranging-coins) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
