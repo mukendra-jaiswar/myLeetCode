@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0371-sum-of-two-integers) |
 | [0400-nth-digit](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0400-nth-digit) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0441-arranging-coins) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0657-robot-return-to-origin) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0371-sum-of-two-integers) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0461-hamming-distance](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0461-hamming-distance) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
