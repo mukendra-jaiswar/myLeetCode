@@ -1,18 +1,28 @@
+
 class Solution {
     public int arrangeCoins(int n) {
+
         long left = 0;
         long right = n;
+
         while (left <= right) {
+
             long mid = left + (right - left) / 2;
-            long coinsNeeded = mid * (mid + 1) / 2;
-            if (coinsNeeded == n) {
+
+            // Total coins required for mid rows
+            long coins = mid * (mid + 1) / 2;
+
+            if (coins == n) {
                 return (int) mid;
-            } else if (coinsNeeded < n) {
+            }
+            else if (coins < n) {
                 left = mid + 1;
-            } else {
+            }
+            else {
                 right = mid - 1;
             }
         }
-        return (int) right;
+
+        return (int)right;
     }
 }
