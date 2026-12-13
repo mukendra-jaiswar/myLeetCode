@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
+| [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2409-count-days-spent-together](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2409-count-days-spent-together) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0657-robot-return-to-origin) |
+| [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
 | [2974-minimum-number-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2974-minimum-number-game) |
 ## Number Theory
 |  |
