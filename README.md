@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0120-triangle) |
 | [0338-counting-bits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Stack
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -358,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 ## Nim Game
 |  |
 | ------- |
@@ -366,4 +370,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0292-nim-game) |
+| [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
