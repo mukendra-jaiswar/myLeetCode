@@ -5,12 +5,12 @@ class Solution {
         {
              sum+=nums[i];
         }
-        int count=0;
-        while(sum%k!=0)
-        {
-            sum--;
-            count++;
-        }
-        return count;
+        // int count=0;
+        // while(sum%k!=0)
+        // {
+        //     sum--;
+        //     count++;
+        // }
+        return sum%k;
     }
 }
