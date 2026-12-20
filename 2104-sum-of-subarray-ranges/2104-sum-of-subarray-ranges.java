@@ -6,7 +6,7 @@ class Solution {
         {
             long min=nums[i];
             long max=nums[i];
-          for(int j=i+1;j<=nums.length-1;j++)
+          for(int j=i;j<nums.length;j++)
           {
             if(nums[j]>max){
                 max=nums[j];
