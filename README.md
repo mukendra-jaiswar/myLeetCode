@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0504-base-7](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0504-base-7) |
 | [0507-perfect-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
+| [0539-minimum-time-difference](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0539-minimum-time-difference) |
 | [0728-self-dividing-numbers](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0728-self-dividing-numbers) |
 | [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0539-minimum-time-difference](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0539-minimum-time-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1480-running-sum-of-1d-array) |
 | [1550-three-consecutive-odds](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1550-three-consecutive-odds) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
 | [0504-base-7](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0504-base-7) |
+| [0539-minimum-time-difference](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0539-minimum-time-difference) |
 | [0657-robot-return-to-origin](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0709-to-lower-case) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -189,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0268-missing-number) |
+| [0539-minimum-time-difference](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0539-minimum-time-difference) |
 | [0977-squares-of-a-sorted-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2974-minimum-number-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2974-minimum-number-game) |
