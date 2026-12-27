@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2409-count-days-spent-together](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2413-smallest-even-multiple) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Queue
