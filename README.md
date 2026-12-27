@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2409-count-days-spent-together](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2409-count-days-spent-together) |
 | [2413-smallest-even-multiple](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2427-number-of-common-factors) |
 | [2469-convert-the-temperature](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2427-number-of-common-factors) |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/3233-find-the-count-of-numbers-which-are-not-special) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Queue
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2427-number-of-common-factors](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2427-number-of-common-factors) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Memoization
 |  |
@@ -413,4 +416,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
