@@ -1,8 +1,8 @@
 class Solution {
     public int commonFactors(int a, int b) {
-        int small=a>b?b:a;
+        // int small=a>b?b:a;
         int commonDivisorCount=0;
-        for(int i=1;i<=small;i++){
+        for(int i=1;i<=a;i++){
             if(a%i==0 && b%i==0){
                 commonDivisorCount++;
             }
