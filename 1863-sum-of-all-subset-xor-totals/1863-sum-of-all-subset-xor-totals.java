@@ -1,23 +1,22 @@
 class Solution {
+    int sum = 0;
+
     public int subsetXORSum(int[] nums) {
+        find(nums, 0, 0);
+        return sum;
+    }
 
-        int n = nums.length;
-        int sum = 0;
+    void find(int[] nums, int index, int xor) {
 
-        for (int i = 0; i < (1 << n); i++) {
-
-            int xor = 0;
-
-            for (int j = 0; j < n; j++) {
-
-                if ((i & (1 << j)) != 0) {
-                    xor = xor ^ nums[j];
-                }
-            }
-
+        if (index == nums.length) {
             sum += xor;
+            return;
         }
 
-        return sum;
+        // Include element
+        find(nums, index + 1, xor ^ nums[index]);
+
+        // Exclude element
+        find(nums, index + 1, xor);
     }
 }
