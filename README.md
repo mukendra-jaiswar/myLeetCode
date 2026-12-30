@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 | [1486-xor-operation-in-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
+| [1688-count-of-matches-in-tournament](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2409-count-days-spent-together](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2409-count-days-spent-together) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0657-robot-return-to-origin) |
 | [1518-water-bottles](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1518-water-bottles) |
+| [1688-count-of-matches-in-tournament](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1688-count-of-matches-in-tournament) |
 | [2974-minimum-number-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2974-minimum-number-game) |
 ## Number Theory
 |  |
