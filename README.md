@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0371-sum-of-two-integers) |
+| [0396-rotate-function](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0396-rotate-function) |
 | [0400-nth-digit](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0400-nth-digit) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0412-fizz-buzz](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0412-fizz-buzz) |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0396-rotate-function](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0396-rotate-function) |
 | [0539-minimum-time-difference](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0539-minimum-time-difference) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0120-triangle) |
 | [0279-perfect-squares](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0338-counting-bits) |
+| [0396-rotate-function](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0396-rotate-function) |
 | [0509-fibonacci-number](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/1025-divisor-game) |
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/mukendra-jaiswar/myLeetCode/tree/master/2571-minimum-operations-to-reduce-an-integer-to-0) |
